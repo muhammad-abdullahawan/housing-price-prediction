@@ -1,0 +1,8 @@
+Study,Model,RMSE (log),R²,Notes
+De Cock (2011) — Original Dataset Paper,Multiple Regression,0.18,0.81,Baseline study introducing dataset
+Madhuri et al. (2019),Random Forest,0.135,0.89,Ensemble methods study
+Truong et al. (2020),XGBoost,0.118,0.92,Gradient boosting comparison
+Kaggle Top 10% Benchmark,Stacked Ensemble,0.11,0.94,Competition leaderboard benchmark
+⭐ Our Study,Linear Regression (Baseline),0.1269,0.9185,Our baseline model
+⭐ Our Study,Random Forest (Tuned),0.1383,0.9047,Our tuned RF model
+⭐ Our Study,XGBoost (Tuned),0.1202,0.9252,Our best model

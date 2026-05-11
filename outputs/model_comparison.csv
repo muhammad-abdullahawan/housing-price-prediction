@@ -1,0 +1,6 @@
+Model,RMSE (log),RMSE ($),MAE ($),R²,Train Time (s)
+Linear Regression (Baseline),0.1269,"$20,677","$14,494",0.9185,0.05
+Random Forest (Default),0.1425,"$24,091","$16,331",0.8894,2.95
+Random Forest (Tuned),0.1383,"$22,362","$15,615",0.9047,1.23
+XGBoost,0.1253,"$20,786","$14,084",0.9177,1.15
+XGBoost (Tuned),0.1202,"$19,817","$13,498",0.9252,1.84
